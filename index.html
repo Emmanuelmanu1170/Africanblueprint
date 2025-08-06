@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>InfinityEarn | African Blueprint</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(to right, #00c853, #009688);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      margin-top: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #007e3a;
+      font-size: 1.7em;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      font-size: 1.1em;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .btn {
+      font-size: 16px;
+      border: none;
+      padding: 14px 26px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      display: inline-block;
+    }
+
+    .submit-btn {
+      background-color: #ff9800;
+      color: white;
+      margin-right: 15px;
+    }
+
+    .submit-btn:hover {
+      background-color: #f57c00;
+    }
+
+    .pay-btn {
+      background-color: #00c853;
+      color: white;
+    }
+
+    .pay-btn:hover {
+      background-color: #009a3c;
+    }
+
+    #telegram {
+      display: none;
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .bonus-section {
+      background: linear-gradient(to right, #ffe0b2, #e1bee7);
+      color: #1a1a1a;
+      border-left: 6px solid #ff6f00;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+      text-align: left;
+      padding: 30px;
+      margin-top: 30px;
+      border-radius: 10px;
+    }
+
+    .bonus-heading {
+      font-size: 2.2em;
+      color: #d84315;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    .bonus-list {
+      font-size: 1.3em;
+      padding-left: 25px;
+      list-style-type: none;
+    }
+
+    .bonus-list li {
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #e0ffe9;
+      color: #333;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    .support {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 1em;
+      color: #444;
+    }
+
+    .support a {
+      color: #00796b;
+      text-decoration: none;
+    }
+
+    .support a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>InfinityEarn Access</h1>
+    <p>African Blueprint by Coach Emmanuel Manu</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>What You’ll Learn:</h2>
+      <ul>
+        <li>✅ Monetize international TikTok accounts even as a beginner</li>
+        <li>✅ Automate WhatsApp for sales (zero coding)</li>
+        <li>✅ Create & schedule content with AI (fast & free tools)</li>
+        <li>✅ Boost your digital marketing skills in days (not months)</li>
+        <li>✅ Affiliate marketing blueprint that actually works</li>
+        <li>✅ Earn daily just by sharing your referral link</li>
+      </ul>
+    </div>
+
+    <div class="card bonus-section">
+      <h2 class="bonus-heading">🎁 HUGE BONUSES INCLUDED 🎁</h2>
+      <ul class="bonus-list">
+        <li>🚀 <strong>FREE Coding Strategy</strong> – Learn how to build your first simple website from scratch</li>
+        <li>📱 <strong>FREE Pro Apps</strong> – Tools for content, marketing, and automation success</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Access the Full Course – Only ₵149</h2>
+      <form action="https://formsubmit.co/kwabenaemma0554263293@gmail.com" method="POST">
+        <input type="email" name="email" placeholder="Your Email Address" required>
+        <input type="tel" name="phone" placeholder="Your Mobile Number" required>
+        <button type="submit" class="btn submit-btn">Submit Details</button>
+      </form>
+
+      <button class="btn pay-btn" onclick="payWithPaystack()">Pay Now with Paystack</button>
+
+      <div id="telegram">
+        ✅ Payment Successful! Join your class here:<br />
+        <a href="https://t.me/+LH6Fv4HspjJlOTM0" target="_blank">Join Telegram Group</a>
+      </div>
+    </div>
+
+    <div class="support">
+      Need help? Contact: <a href="mailto:kwabenaemma0554263293@gmail.com">kwabenaemma0554263293@gmail.com</a>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 InfinityEarn | Coach Emmanuel Manu
+  </footer>
+
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script>
+    function payWithPaystack() {
+      const email = document.querySelector('input[name="email"]').value;
+      if (!email || !email.includes("@")) {
+        alert("Please enter your email address before paying.");
+        return;
+      }
+
+      let handler = PaystackPop.setup({
+        key: 'pk_live_ddbf47d168d6849ef29050ffc35c98a12e11e38b',
+        email: email,
+        amount: 14900, // in pesewas (₵149)
+        currency: 'GHS',
+        callback: function(response) {
+          document.getElementById('telegram').style.display = 'block';
+        },
+        onClose: function() {
+          alert("Payment window closed.");
+        }
+      });
+
+      handler.openIframe();
+    }
+  </script>
+</body>
+</html>
